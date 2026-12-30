@@ -34,7 +34,8 @@ Most of these appeared in late 2026, when a lot of people were solving the same 
 - [Cab 9 Chase](https://github.com/ezjones/cab-9-chase) - Path-traced flying-taxi chase in the rain, with its prompts and a keyframed choreography file. C++ and Vulkan. MIT.
 - [Future City](https://github.com/t9t9/FutureCity) - Rainy cyberpunk city you can fly through in a browser, with furnished rooms behind the windows. [Live](https://t9t9.github.io/FutureCity/). ⚠️ No licence stated.
 - [citygen](https://github.com/hxtnv/citygen) - Streets, junctions, kerbs, lane markings and building lots from a seed, for three.js or as plain data. MIT.
-- [RallyBench](https://github.com/matthewthedude/rallybench) - Complete rally stage on a wet forest road in WebGPU. The [film version](https://github.com/matthewthedude/rallybench-film) is Blender Python. Both MIT.
+- [RallyBench film](https://github.com/matthewthedude/rallybench-film) - Very realistic rally car on a wet road, built by about 100 Blender Python scripts: car, forest, puddles, spray, sound and film grade. Scripts MIT, scenes CC BY 4.0.
+- [RallyBench](https://github.com/matthewthedude/rallybench) - The same stage as a browser game in WebGPU. MIT.
 - [Riffshift](https://github.com/alexz006/riffshift) - Combat racing game in WebGPU with generated tracks. GPL-3.0.
 
 ## Lighting and rendering
