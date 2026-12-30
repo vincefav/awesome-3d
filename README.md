@@ -30,6 +30,7 @@ This is a short list on purpose. To get in, a project has to show pictures or vi
 ## Whole scenes to learn from
 
 - [RallyBench film](https://github.com/matthewthedude/rallybench-film) - Very realistic rally car on a wet road, built by about 100 Blender Python scripts: car, forest, puddles, spray, sound and film grade. Scripts MIT, scenes CC BY 4.0.
+- [London Fox](https://github.com/petergpt/london-fox) - A moving fox rebuilt in C++ from under a minute of video, with 1.27 million strands of fur. All 39 versions are kept, from bare head to final. MIT.
 - [RallyBench](https://github.com/matthewthedude/rallybench) - The same stage as a browser game in WebGPU. MIT.
 - [Video to 3D walkthrough](https://github.com/echris6/video-to-3d-walkthrough) - A 15-second video rebuilt as a walkable house, with every step kept. MIT.
 
