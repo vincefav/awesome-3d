@@ -37,6 +37,7 @@ This is a short list on purpose. To get in, a project has to show pictures or vi
 ## Lighting and rendering
 
 - [vork](https://github.com/voyager-so/vork) ✅ - Path tracer that renders a scene from one JSON file, no editor. MIT or Apache-2.0.
+- [Tambora](https://github.com/ZDisket/Tambora) - Fast ray-traced render engine for Blender 5.3 that works with Cycles materials and lights. Version 0.1; one open report of it crashing on Windows. GPL-3.0.
 - [directed-lighting](https://github.com/directed-games/directed-lighting) - Global illumination, lightmap baking, ray-traced reflections, fog and look presets for three.js on WebGPU. MIT.
 - [QuasiRay](https://github.com/jordan-gibbs/QuasiRay) - Approximates ray tracing in three.js by caching light in Gaussian splats. Alpha. MIT.
 - [three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) - Path tracing for three.js scenes. MIT.
